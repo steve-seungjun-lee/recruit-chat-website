@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# 데이터베이스 파일 (로컬 테스트용)
+*.db
+
+# 환경 변수
+.env
+.env.local
+
+# 로그 파일
+*.log
+npm-debug.log*
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo

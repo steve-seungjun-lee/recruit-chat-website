@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>채용 지원하기 - 대화형 지원서</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 헤더 -->
+        <header class="header">
+            <h1>🎯 채용 지원하기</h1>
+            <p>대화를 통해 간편하게 지원서를 작성해보세요</p>
+        </header>
+
+        <!-- 채팅 영역 -->
+        <div class="chat-container" id="chatContainer">
+            <div class="chat-message bot">
+                <div class="message-bubble">
+                    안녕하세요! 채용 지원을 환영합니다. 😊<br>
+                    몇 가지 질문에 답변해주시면 지원서가 완성됩니다.<br><br>
+                    먼저, <strong>성함</strong>을 알려주시겠어요?
+                </div>
+            </div>
+        </div>
+
+        <!-- 입력 영역 -->
+        <div class="input-container">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="여기에 답변을 입력하세요..."
+                autofocus
+            >
+            <button id="sendButton">전송</button>
+        </div>
+
+        <!-- 진행 상태 표시 -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+            <p class="progress-text" id="progressText">1/7 질문</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
